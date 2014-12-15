@@ -238,3 +238,5 @@ task
 看书  java泛型一章看完 统计学系方法 条件随机场。
 英语 4级单词  30min
 [工作] cummunity Detection
+
+**加油**
