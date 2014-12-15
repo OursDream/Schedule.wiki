@@ -1,2 +1,2 @@
 unix path 
-consider /../ 
+consider /../   //   /.../.../ case
