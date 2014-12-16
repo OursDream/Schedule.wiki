@@ -234,9 +234,13 @@ task
 * 学习英语，过一遍四六级词汇  每天看一个TED 听conversation
 
 ### 15/12/2014 Mon Dec
-算法6题
-看书  java泛型一章看完 统计学系方法 条件随机场。
-英语 4级单词  30min
-[工作] cummunity Detection
+* 算法6题
+* 看书  java泛型一章看完 统计学系方法 条件随机场。
+* 英语 4级单词  30min
+* [工作] cummunity Detection
 
 **加油**
+
+###finish infor
+[算法]3题 [看书]统计学习方法 条件随机场的定义形式与推到。 [英语]看了一个ted，听了3个conversation
+[工作]cummunity Detection 算法 fast unfolding  ，从服务器上导入导出微博1年数据。结果发现跳板机存储容量太小，无法完全拷贝出来。
