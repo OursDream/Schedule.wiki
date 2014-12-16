@@ -244,3 +244,9 @@ task
 ###finish infor
 [算法]3题 [看书]统计学习方法 条件随机场的定义形式与推到。 [英语]看了一个ted，听了3个conversation
 [工作]cummunity Detection 算法 fast unfolding  ，从服务器上导入导出微博1年数据。结果发现跳板机存储容量太小，无法完全拷贝出来。
+
+### 16/12/2014 Tue Dec
+* 算法 4题
+* 看书 java泛型一章
+* 英语 4级单词 30min 一个Ted，一个conversation精听
+* 工作 写好数据导入导出脚本，开始着手实现fast unfolding算法
