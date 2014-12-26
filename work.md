@@ -21,13 +21,5 @@ http://hadoop.apache.org/docs/r1.0.4/cn/quickstart.html
 
 # rest
 python 日期 时间戳转换
-
-按关系网读取专题
-URL 	http://192.168.2.23:8001/api/topic_network
-Test URL 	http://192.168.2.23:8001/api/topic_network?task_id=r5522
-Method 	GET
-参数 	名称 	类型 	说明
-task_id 	string 	专题任务id: rxxxx
-返回结果字段 	名称 	类型与范围 	说明
-state 	integer 	查询状态  1—成功  0—输入的时间超出专题监控范围 （需要添加个-1 表示net_type 不对）
-jsonstr 	string 	前端需要的数据结构的json格式 
+完成了关系网/时间线/河流图的rest接口
+添加对tmp关系网的接口和放射图的接口。
