@@ -15,7 +15,9 @@
 
 **英语(待添加)**
 
-###month plan
-* 1月 强化算法训练，完成leetcode，并看Cracking The Coding Interview(实现习题可以转移到下个月); 投简历，找实习(这个尽早，最好在10号前); 项目要做，只专注一个，要做好！看 hadoop
-2月  强化算法训练，完成Cracking The Coding Interview习题;继续实习;跟进项目，要做好;
-3
+###month plan(待细化)
+* 1月 强化算法训练，完成leetcode，并看Cracking The Coding Interview(实现习题可以转移到下个月); 投简历，找实习(这个尽早，最好在10号前); 项目要做，只专注一个，要做好！学习hadoop。
+2月  强化算法训练，完成Cracking The Coding Interview习题;继续实习;跟进项目，要做好;深入了解hadoop。
+3月  强化算法训练，再刷一遍leetcode，学习机器学习的各个模型，看统计学习方法，并实现模型。
+4月  编程书籍，java ，c++ ，设计模式，python; 编程刷一遍leetcode 
+5月  看linux ， 操作系统，网络，
