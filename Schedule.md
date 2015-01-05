@@ -419,3 +419,6 @@ task：
 * 看Cracking The Coding Interview
 * 买单词书，买pad套。
 * 工作上 补上昨天拉下的内容。
+
+
+***很好啊，加油，我会监督你的***
