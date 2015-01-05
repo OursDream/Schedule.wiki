@@ -409,10 +409,13 @@ rest接口基本完成，还有个别新增的接口。
 
 # hello 2015！
 ### 5/1/2015 Mon 
-关键的一年，拼了！ 2015计划 写在了2015 temporary Summary 里。还没写完，还有好多地方没有想清楚，没有细化，今明两天完成整个year plan。
+关键的一年，拼了！  
 
-今天刷算法题，平均要求4题
-关注实习，投简历
-看Cracking The Coding Interview
-买单词书，买pad套。
-工作上 补上昨天拉下的内容。
+2015计划 写在了2015 temporary Summary 里。还没写完，还有好多地方没有想清楚，没有细化，今明两天完成整个year plan。
+
+task：
+* 今天刷算法题，平均要求4题
+* 关注实习，投简历
+* 看Cracking The Coding Interview
+* 买单词书，买pad套。
+* 工作上 补上昨天拉下的内容。
