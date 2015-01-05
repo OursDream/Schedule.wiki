@@ -23,3 +23,5 @@ http://hadoop.apache.org/docs/r1.0.4/cn/quickstart.html
 python 日期 时间戳转换
 完成了关系网/时间线/河流图的rest接口
 添加对tmp关系网的接口和放射图的接口。
+
+django post请求 403错误 解决方法  http://blog.csdn.net/chenlei0630/article/details/42421827
