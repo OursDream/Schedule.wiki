@@ -428,8 +428,8 @@ task：
 
 ### 6/1/2015 Tue
 task：
-算法题 4道
-看cracking the coding Interview 2章
-看Data-Intensive text Processing with mapReduce 第1章
-pad套下单
-完成rest的修改;修改河流图数据的展现;
+* 算法题 4道
+* 看cracking the coding Interview 2章
+* 看Data-Intensive text Processing with mapReduce 第1章
+* pad套下单
+* 完成rest的修改;修改河流图数据的展现;
