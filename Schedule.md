@@ -422,3 +422,14 @@ task：
 
 
 ***很好啊，加油，我会监督你的***
+
+###finish infor
+工作上，rest修改还差一点，买pad套 选好了不知道邮寄地址还没下单，看cracking the coding Interview 1章，算法2道。
+
+### 6/1/2015 Tue
+task：
+算法题 4道
+看cracking the coding Interview 2章
+看Data-Intensive text Processing with mapReduce 第1章
+pad套下单
+完成rest的修改;修改河流图数据的展现;
