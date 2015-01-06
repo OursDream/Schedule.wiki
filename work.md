@@ -25,3 +25,5 @@ python 日期 时间戳转换
 添加对tmp关系网的接口和放射图的接口。
 
 django post请求 403错误 解决方法  http://blog.csdn.net/chenlei0630/article/details/42421827
+
+数据库表插入出错：错误原因：1数据库表设计问题，自增键应该是唯一主键，其他的可能做主键的组合字段可以设为unique。  2数据库表自增值已经达到了最大值上限。  3django 插入数据时的构造函数  直接用默认的 ， 用objects.create()出错。
