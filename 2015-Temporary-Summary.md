@@ -18,9 +18,20 @@
 **英语(待添加)**
 
 ###month plan(看的书籍待细化)
-* 1月 强化算法训练，完成leetcode，并看Cracking The Coding Interview(实现习题可以转移到下个月); 投简历，找实习(这个尽早，最好在10号前); 项目要做，只专注一个，要做好！学习hadoop。
-* 2月  强化算法训练，完成Cracking The Coding Interview习题;继续实习;跟进项目，要做好;深入了解hadoop。
-* 3月  强化算法训练，再刷一遍leetcode，学习机器学习的各个模型，看统计学习方法，并实现模型。
-* 4月  编程书籍，java ，c++ ，设计模式，python; 编程刷一遍leetcode ;看招聘信息，及面经笔经
-* 5月  看linux ，shell脚本， 操作系统，网络， 编程(根据情况选择继续leetcode 还是其他oj)，关注实习校招。
-* 6月  看NLP和Ml 和dM的专业性书籍，编程刷题(POJ  or others)。 列出心仪的公司list 并分别了解。
+* 1月 强化算法训练，完成leetcode，并看Cracking The Coding Interview(实现习题可以转移到下个月); 投简历，找实习(这个尽早，最好在10号前); 项目要做，只专注一个，要做好！学习hadoop(看《Data-Intensive Text Processing with MapReduce》和 《MapReduce Design Pattern》)。
+
+* 2月  强化算法训练，完成Cracking The Coding Interview习题;继续实习;跟进项目，要做好;深入了解hadoop，并能达到熟练应用的效果。看《深入理解计算机系统》《编程珠玑》
+
+* 3月  强化算法训练，再刷一遍leetcode，学习机器学习的各个模型，并实现模型。看《统计学习方法》《自然语言处理》《编程之美》
+
+* 4月  强化算法训练，再刷一遍leetcode;编程书籍，java（《JAVA编程思想》《深入理解JAVA虚拟机》） ，c++（《Effective C++》《STL源码剖析》《C缺陷与陷阱》）;
+
+* 5月 强化算法训练，将《编程之美》上的一些题实现;编程书籍，设计模式（《Head First设计模式》），python（），linux(《鸟哥私房菜》《Unix高级编程》) ，shell脚本(《shell脚本学习指南》); 
+
+* 6月  强化算法训练，编程刷题(POJ  or others)。看《挑战程序设计竞赛（第2版）》，看NLP和Ml 和DM的专业性书籍， 列出心仪的公司list 并分别了解。
+
+* 7月  看 操作系统，网络， 编程(根据情况选择继续leetcode 还是其他oj)，关注实习校招。
+
+* 8月 关注招聘信息，找师兄师姐内推，一定要趁早。 看面经笔经;总结知识;
+
+* 9月 开始忙碌与各个招聘之间，注意总结; 查缺补漏;
