@@ -18,6 +18,8 @@ db.collection.drop（）;
 安装hadoop
 http://hadoop.apache.org/docs/r1.0.4/cn/quickstart.html
 
+task表修改，并新建一个任务表
+
 
 # rest
 python 日期 时间戳转换
