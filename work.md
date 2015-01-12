@@ -19,6 +19,7 @@ db.collection.drop（）;
 http://hadoop.apache.org/docs/r1.0.4/cn/quickstart.html
 
 task表修改，并新建一个任务表
+修改配置和获得子专题的rest
 
 
 # rest
