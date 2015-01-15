@@ -18,8 +18,10 @@ db.collection.drop（）;
 安装hadoop
 http://hadoop.apache.org/docs/r1.0.4/cn/quickstart.html
 
-task表修改，并新建一个任务表
-修改配置和获得子专题的rest
+改网络图重复节点问题  点id 和边id的问题  
+
+
+
 
 
 # rest
@@ -31,3 +33,6 @@ django post请求 403错误 解决方法  http://blog.csdn.net/chenlei0630/artic
 
 我记住你了！！ 调了一下午啊！！
 数据库表插入出错：错误原因：1数据库表设计问题，自增键应该是唯一主键，其他的可能做主键的组合字段可以设为unique。  2数据库表自增值已经达到了最大值上限。  3django 插入数据时的构造函数  直接用默认的 ， 用objects.create()出错。
+
+task表修改，并新建一个任务表
+修改配置和获得子专题的rest
