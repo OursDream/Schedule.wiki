@@ -518,4 +518,6 @@ finish info
 * [学习]算法三题，看书CTCI1章(OOP),看MapReduce
 * 加油！
 
+###finish infor
+完成了时间线和河流图对事件名的支持，同时加入了log功能。
 ***老公，我爱你，爱你，爱你***
