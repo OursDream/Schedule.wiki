@@ -520,4 +520,4 @@ finish info
 
 ###finish infor
 完成了时间线和河流图对事件名的支持，同时加入了log功能。分离了临时图和关系网程序，并传到git上了。算法两题，CTCI(OOP)看完。mapreduce没看。
-***老公，我爱你，爱你，爱你***
+
