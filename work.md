@@ -26,6 +26,8 @@ http://hadoop.apache.org/docs/r1.0.4/cn/quickstart.html
 服务日志
 请教服务日志如何定位出错位置？
 
+将头文件加入合适的命名空间。 并修改相应的程序。
+
 
 
 
