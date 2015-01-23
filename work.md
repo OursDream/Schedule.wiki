@@ -28,6 +28,8 @@ http://hadoop.apache.org/docs/r1.0.4/cn/quickstart.html
 
 将头文件加入合适的命名空间。 并修改相应的程序。
 
+学习如何解决git的冲突
+
 
 
 
