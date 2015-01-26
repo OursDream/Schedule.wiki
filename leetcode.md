@@ -7,3 +7,7 @@ int表示范围的最小值取绝对值还是负数！！记住
 
 另外不能用if(a*b <0) 来判断a，b异号  如果 a =-2147483648 b = -1 a×b 依然小于0 
 **要将min先做long转型才可以。**
+
+
+int L=1; int num=1; string str ="a";
+if(L-num >=str.size()) 结果总是ture; why??
