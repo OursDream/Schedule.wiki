@@ -11,3 +11,6 @@ int表示范围的最小值取绝对值还是负数！！记住
 
 int L=1; int num=1; string str ="a";
 if(L-num >=str.size()) 结果总是ture; why??
+string::size（） 返回值为size_t,
+**typedef unsigned int size_t**
+**size_t是无符号,int是有符号的。**
