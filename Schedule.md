@@ -601,3 +601,7 @@ kaggle项目该上马了(不能再拖了！！)
 ### 2/2/2015 Mon
 [工作] 编写网网络聚类算法，写项目文档(2.2-2.4完成)。开始写专利。
 [学习]开始动手kaggle ，先找找相关内容，做大致了解。 今天主要完成工作。
+
+亲，你都不太care我的日常工作了。
+but the moment i saw your schedule which is so inspiring i feel proud of you.
+we have to stick to our promise.
