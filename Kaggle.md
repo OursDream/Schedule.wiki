@@ -6,10 +6,10 @@
 预测未投放过的位置+广告的组合
 
 常见概率模型
-position model
-cascade  model
-user browsing model
-dynamic bayesian network model
+* position model
+* cascade  model
+* user browsing model
+* dynamic bayesian network model
 
-资料
+**资料**
 http://wenku.baidu.com/link?url=7445Tc6fxl2kEt7857d6OTaic5aNCywwM18oWdIEgGHREEExtfWdCBYx5JsUgGeKgUoR5GiIuEjYZj4eMUapxB_GIAui_PARFST646iHA6S
