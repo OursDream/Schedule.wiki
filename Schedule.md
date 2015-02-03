@@ -624,3 +624,7 @@ hi, i would like to write the plan and comments in english. just do not pay atte
 the structure of the sentence , what we have to do is the first step, adaping ourselves to the english environment , familiarizing our fingers with the letters.
 
 you have finished  fabulous work yesterday . Keep going!
+
+thanks~ my love.
+
+新增临时任务：修改检索部分Rest接口。
