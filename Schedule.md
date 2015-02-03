@@ -605,3 +605,17 @@ kaggle项目该上马了(不能再拖了！！)
 亲，你都不太care我的日常工作了。
 but the moment i saw your schedule which is so inspiring i feel proud of you.
 we have to stick to our promise.
+
+YES，I Do
+
+###finish infor
+工作上网络聚类算法写完了，但是效果不好，还需要改进。项目文档昨天只写了一点点(今明两天加紧写好)。专利开始写了，今天写完。kaggle上CTR prediction 将要结束了，还剩下7天。这些天，我将跟着了解并尝试做出个结果，提交看看水平。但是这个项目只能作为试水了。现在还有一个CCF大数据竞赛，是学生成绩预测的，3月12日截至。可以去做这个 http://www.pkbigdata.com/c/00000000058
+
+###3/2/2015 Tue
+[工作]写完专利文档(8小时  9-17点)。
+[学习]
+联系口语 (0.5h  18:30-19:00)
+kaggle CTR预测  预处理数据，最好能找到一个方案，并写出一个baseline(3小时 19-22点)
+看书《挑战程序设计竞赛》 （0.5h 时间自由安排  实验室或宿舍）
+
+cheer up！
