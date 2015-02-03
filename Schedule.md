@@ -619,3 +619,8 @@ kaggle CTR预测  预处理数据，最好能找到一个方案，并写出一�
 看书《挑战程序设计竞赛》 （0.5h 时间自由安排  实验室或宿舍）
 
 cheer up！
+
+hi, i would like to write the plan and comments in english. just do not pay attention on the grammer and even
+the structure of the sentence , what we have to do is the first step, adaping ourselves to the english environment , familiarizing our fingers with the letters.
+
+you have finished  fabulous work yesterday . Keep going!
