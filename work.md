@@ -46,3 +46,6 @@ django post请求 403错误 解决方法  http://blog.csdn.net/chenlei0630/artic
 
 task表修改，并新建一个任务表
 修改配置和获得子专题的rest
+
+###首页事件名没出来的问题
+是由于rest请求去查库时用的实体类型是"eve"，而库里存储时用到的是“evt”
