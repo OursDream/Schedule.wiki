@@ -54,3 +54,7 @@ task表修改，并新建一个任务表
 
 ###热点实体没有出来的问题
 是由于mongo库和查询的类型不同，ch和type字段在mongo库中是int32而在rest查询时确实以str的形式查询的。
+
+###screen 处于attached无法连接的问题
+screen -D  -r ＜session-id>
+解释：-D -r 先踢掉前一用户，再登陆。
