@@ -7,11 +7,11 @@
 * almost every young adult once had a dream of going abroad **because** life abroad could supply them with something more attractively,**that is**,rich income, superior living envrionment and  less peer pression
 
 ------
-To chat with Andrew Ng I almost have to **tackle** him.   
-Deep learning has become one of computing’s hottest topics, **in large part due to** the last decade of work by Geoff Hinton, now a top Googler.
-**This approach is being applied to aims as** disparate as having computers _spot tumors_ and travel guides that recognize the mood of a restaurant.
-what does "spot tumors" mean?
-**Despite the grand visions**, he is very friendly and soft-spoken, **the kind of person** you’d feel really guilty interrupting. 
-the technology isn’t mature enough for me to give a **pithy** answer.
-The gains haven’t been huge but there are gains. 
-I think time is **super important** but none of us have **figured out** the right algorithms for exploring it.
+* To chat with Andrew Ng I almost have to **tackle** him.   
+* Deep learning has become one of computing’s hottest topics, **in large part due to** the last decade of work by Geoff Hinton, now a top Googler.
+* **This approach is being applied to aims as** disparate as having computers _spot tumors_ and travel guides that recognize the mood of a restaurant.
+* what does "spot tumors" mean?
+* **Despite the grand visions**, he is very friendly and soft-spoken, **the kind of person** you’d feel really guilty interrupting. 
+* the technology isn’t mature enough for me to give a **pithy** answer.
+* The gains haven’t been huge but there are gains. 
+* I think time is **super important** but none of us have **figured out** the right algorithms for exploring it.
