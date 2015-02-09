@@ -28,3 +28,15 @@ adj. 	月的，月球的;阴历的;（光）苍白的，微弱的;银的，含�
 freer
 n. 	给予自由的人或事物
 adj. 	自由的( free的比较级 );免费的;空闲的;摆脱…的
+
+she wanted to discover how the Moon and of Mars would affect human movement.
+The Moon has less gravity than the Mars does, so at lunar gravity, the divers struggled to keep their balance and walked awkwardly.
+**discover how... would affect...**
+attach sth to sb
+conclude that
+struggle to do 
+
+I want to discover how the internet affect human life. 
+
+
+
