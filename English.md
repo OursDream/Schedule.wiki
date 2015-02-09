@@ -15,3 +15,14 @@
 * the technology isn’t mature enough for me to give a **pithy** answer.
 * The gains haven’t been huge but there are gains. 
 * I think time is **super important** but none of us have **figured out** the right algorithms for exploring it.
+
+2/9
+diver
+n. 	潜水员;跳水者，跳水运动员;潜鸟;〈俚〉潜水艇
+
+lunar
+adj. 	月的，月球的;阴历的;（光）苍白的，微弱的;银的，含银的
+
+freer
+n. 	给予自由的人或事物
+adj. 	自由的( free的比较级 );免费的;空闲的;摆脱…的
