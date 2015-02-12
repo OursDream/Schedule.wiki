@@ -34,3 +34,6 @@ Google对简历要求不死板。常规的CV OK,带有创意的也很能接受�
 
 我记得知乎有一个问题，就是讲什么是一个好的面试题，有一个回答是说，**看你有没有build things up和解决问题的能力**，我很赞同。
 
+
+# 刷题网站目前所知有lintcode,leetcode,topcoder, code force？
+
