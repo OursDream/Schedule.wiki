@@ -14,3 +14,9 @@ if(L-num >=str.size()) 结果总是ture; why??
 string::size（） 返回值为size_t,
 **typedef unsigned int size_t**
 **size_t是无符号,int是有符号的。**
+
+>             if myset:
+>                 ans+=[[num[0]]+lis for lis in myset]
+>             else:
+>                 ans+=[[num[0]]]
+python 中如果myset为空ans+=[[num[0]]+lis for lis in myset] 语句执行结果为空
