@@ -3,11 +3,18 @@ consider /../   //   /.../.../ case
 
 ## python 
 python 判断none
+
 python hashlib.md5;
+
 python 单引号和双引号区别
+
 python is 和==的区别  （小的整数和字符串常量可能会有缓存机制的问题。P164）
+
 python 没有++和--运算符
+
 python 没有 ?: 没有switch语句，没有do... while 语句
+
+python 中not的用法：区分
 
 了解一些常用包  os，sys,random，re(模式匹配)，copy，pickle
 了解常用的方法  dir(),exec(),execfile，type()
