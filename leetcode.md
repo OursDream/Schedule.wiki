@@ -20,3 +20,6 @@ string::size（） 返回值为size_t,
 >             else:
 >                 ans+=[[num[0]]]
 python 中如果myset为空ans+=[[num[0]]+lis for lis in myset] 语句执行结果为空
+
+
+**python 中切片是浅拷贝。。。 常常会引起错误，  注意！！**
