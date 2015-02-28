@@ -11,3 +11,7 @@ http://www.quora.com/What-are-good-tools-to-extract-key-words-and-or-topics-tags
 http://research.microsoft.com/en-us/um/beijing/projects/letor/
 
 ## kaggle 上的竞赛
+
+## mahout
+http://mahout.apache.org/
+
