@@ -58,3 +58,6 @@ task表修改，并新建一个任务表
 ###screen 处于attached无法连接的问题
 screen -D  -r ＜session-id>
 解释：-D -r 先踢掉前一用户，再登陆。
+
+### mongodb C++ driver wiki
+https://github.com/mongodb/mongo-cxx-driver/wiki/Tutorial
