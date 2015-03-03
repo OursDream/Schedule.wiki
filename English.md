@@ -40,3 +40,18 @@ I want to discover how the internet affect human life.
 
 
 
+
+***
+**why would you like to go abroad?**
+
+almost every young adult once had a dream of going abroad because life abroad could supply them with something more attractively,that is,rich income, superior living envrionment and less peer pression
+
+enrich my mind and know another culture better.not only can we learn a new language,but we can meet people from different background and culture and make friends with them.and that will be very conducive/helpful to accumulate my experience and knowledge.
+
+i am in Beijing province. my name is Charlie. i'd like to go abroad because **life abroad could supply me with something more attractively,that is,rich income, superior living envrionment and less peer pression**.not only these, but it can enrich my mind also.  I can make friend with people from different countries and taste the special culture and of course the food!!!.  it is amazing and wonderful. it can be very condusive/helpful to accumulate my experience and knowledge. 
+
+many of my classmate decided to go abroad. it affected me.  
+
+ it's just a dream for me considering the fact such as my parents, money, gf. 
+
+but preblems is money.
