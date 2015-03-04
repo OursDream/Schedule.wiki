@@ -55,3 +55,36 @@ many of my classmate decided to go abroad. it affected me.
  it's just a dream for me considering the fact such as my parents, money, gf. 
 
 but preblems is money.
+
+***
+but **before we start**， **i'd like to mention** a few things your text **doesn't go into**.
+
+**it's interesting（or other adj） to note that**... 
+
+the earliest insurance policies **were what we called** bottomry contracts.
+
+grant loan to,
+
+with the understanding,
+
+accrording to ;
+
+Interest on loans varied according to how risky it was to transport the goods.
+
+go up;
+
+**even the most **cautious merchants **became willing to **risk shipping their goods over long distance, **not to mention** in hazardous weather conditions when they had this kind of protection available.
+
+generally speaking;
+
+serve as；
+
+pretty much ;
+
+salient 
+显著的，突出的;重要的，主要的;跳跃的;（指角）凸出的
+n. 	凸角，[建]突出部;<军>进攻或防卫阵地的突出部分
+
+paramount 
+adj. 	最高的，至上的;最重要的，主要的;卓越的;有最高权力的
+n. 	最高，至上;有最高权力的人;元首，首长
