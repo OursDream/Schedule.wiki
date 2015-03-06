@@ -1,4 +1,6 @@
-### 数值计算问题一定要考虑是否超出表示范围。 溢出问题。
+### Math
+**数值计算问题一定要考虑是否超出表示范围。 溢出问题。**
+
 int min = -2147483648;
 System.out.println(Math.abs(min));
 output:-2147483648
@@ -27,3 +29,10 @@ python 中如果myset为空ans+=[[num[0]]+lis for lis in myset] 语句执行结�
 **python 中切片是浅拷贝。。。 常常会引起错误，  注意！！**
 
 **result=[ts+ip for ip in temp]  如果temp为[]  则result也为[]**
+
+##动态规划
+* 凡是可以用递归的都要考虑是否可以用动态规划
+
+##递归
+
+##回溯
