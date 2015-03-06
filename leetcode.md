@@ -15,6 +15,8 @@ string::size（） 返回值为size_t,
 **typedef unsigned int size_t**
 **size_t是无符号,int是有符号的。**
 
+
+## python
 >             if myset:
 >                 ans+=[[num[0]]+lis for lis in myset]
 >             else:
@@ -23,3 +25,5 @@ python 中如果myset为空ans+=[[num[0]]+lis for lis in myset] 语句执行结�
 
 
 **python 中切片是浅拷贝。。。 常常会引起错误，  注意！！**
+
+**result=[ts+ip for ip in temp]  如果temp为[]  则result也为[]**
