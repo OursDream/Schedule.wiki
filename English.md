@@ -92,3 +92,35 @@ n. 	凸角，[建]突出部;<军>进攻或防卫阵地的突出部分
 paramount 
 adj. 	最高的，至上的;最重要的，主要的;卓越的;有最高权力的
 n. 	最高，至上;有最高权力的人;元首，首长
+
+
+***
+**verb to do **
+hope , attempt, dare,decide,desire,expect,intend,learn , offer, need, pretend,promise,propose,purpose,refuse,want,wish
+
+**verb wh-word(wh开头的疑问词)**
+find out， forget，inquire，remember，observe discover
+
+**verb doing**
+can't help， give up , suggest, risk miss,mind,forbid,enjoy,defend,advise
+
+**verb + that_clause**
+confess,declare,deny , imagine, 
+
+**Sentence**
+1. 表达思想不要过于空洞，要提供事实和例子。
+1. 要多用连词，增强连贯性。
+moreover， rather than
+he is in good health！
+it's really a fabulous way to give me the chance.
+how the internet affected chinese people lives.
+so i can have the opportunity to enrich my knowledge concerning this through this great movie.
+An Extra Avenue of Income Plus Great Advertising for your Biz
+
+**phrase**
+go back to work
+stick with your plan
+
+**vocabulary**
+fabulous adj. 	极好的，极妙的;（美貌）惊人的;寓言般的;难以置信的
+avenue n. 	林荫路;大街;途径，手段;〈美〉（南北向）街道
