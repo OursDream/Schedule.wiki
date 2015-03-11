@@ -95,7 +95,8 @@ n. 	最高，至上;有最高权力的人;元首，首长
 
 
 ***
-**verb to do **
+
+**verb to do**
 hope , attempt, dare,decide,desire,expect,intend,learn , offer, need, pretend,promise,propose,purpose,refuse,want,wish
 
 **verb wh-word(wh开头的疑问词)**
@@ -144,3 +145,5 @@ competition
 brass ； copper
 cough 咳嗽
 curve
+
+http://news.iciba.com/study/bilingual/1567634.shtml
