@@ -120,6 +120,8 @@ An Extra Avenue of Income Plus Great Advertising for your Biz
 
 and then many **many results spring up**
 i feel like I **got a crush on** her.
+we have the biggest fortune that there 's not so much obstruction for us
+
 
 **phrase**
 go back to work
@@ -131,6 +133,7 @@ take care of
 out of control
 with a fresh post  第一次发帖
 get a crush on  对某人一件钟情
+fall in love with
 got some plus points  加分项
 a fresh mind and relaxed body
 
