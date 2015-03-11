@@ -117,10 +117,30 @@ how the internet affected chinese people lives.
 so i can have the opportunity to enrich my knowledge concerning this through this great movie.
 An Extra Avenue of Income Plus Great Advertising for your Biz
 
+and then many **many results spring up**
+i feel like I **got a crush on** her.
+
 **phrase**
 go back to work
 stick with your plan
+turn to
+ enlarge your volcabulary
+in this way
+take care of
+out of control
+with a fresh post  第一次发帖
+get a crush on  对某人一件钟情
+got some plus points  加分项
+a fresh mind and relaxed body
+
+
 
 **vocabulary**
 fabulous adj. 	极好的，极妙的;（美貌）惊人的;寓言般的;难以置信的
 avenue n. 	林荫路;大街;途径，手段;〈美〉（南北向）街道
+comfort  n. 安慰，舒适， vt 安慰
+comparsion
+competition
+brass ； copper
+cough 咳嗽
+curve
