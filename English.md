@@ -112,41 +112,147 @@ confess,declare,deny , imagine,
 1. 表达思想不要过于空洞，要提供事实和例子。
 1. 要多用连词，增强连贯性。
 moreover， rather than
+
 he is in good health！
+
 it's really a fabulous way to give me the chance.
+
 how the internet affected chinese people lives.
+
 so i can have the opportunity to enrich my knowledge concerning this through this great movie.
+
 An Extra Avenue of Income Plus Great Advertising for your Biz
 
 and then many **many results spring up**
+
 i feel like I **got a crush on** her.
+
 we have the biggest fortune that there 's not so much obstruction for us
 
 
 **phrase**
+
 go back to work
+
 stick with your plan
+
 turn to
+
  enlarge your volcabulary
+
 in this way
+
 take care of
+
 out of control
+
 with a fresh post  第一次发帖
+
 get a crush on  对某人一件钟情
+
 fall in love with
 got some plus points  加分项
 a fresh mind and relaxed body
-
+turn around 好转(things will turn around)
 
 
 **vocabulary**
+
 fabulous adj. 	极好的，极妙的;（美貌）惊人的;寓言般的;难以置信的
+
 avenue n. 	林荫路;大街;途径，手段;〈美〉（南北向）街道
+
 comfort  n. 安慰，舒适， vt 安慰
+
 comparsion
+
 competition
+
 brass ； copper
+
 cough 咳嗽
+
 curve
 
+**阅读**
 http://news.iciba.com/study/bilingual/1567634.shtml
+
+Where has the time gone?**One minute** I was bringing the Christmas tree down, **the next minute** I'm making preparations for spring and Easter.
+
+**wonderful expression!**
+
+1. Take time  
+
+花时间
+
+Don't worry. I know things haven't been easy and that it will take a little more time for things to pick up, but **things will turn around**.
+
+2. Time left
+
+剩下时间
+
+How much time have we got left to present our findings to the board?
+
+3. Run out of time
+
+没时间了
+
+We need a decision from the bank. We're running out of time.
+
+4. Spare the time
+
+抽出时间
+
+I really cannot **spare more time** on this project.
+
+5. Worth the time
+
+值得花时间
+
+I don't think this account is worth the time we're going to need to make it viable.
+
+6. Save time
+
+节约时间
+
+It will save us **a huge amount of** time if we were to forewarn our suppliers of the changes ahead of the meeting.
+
+7. Waste of time
+
+浪费时间
+
+We've had to input all the data again onto the system. **It's been a such a waste of time**.
+
+8. Spend time
+
+花时间
+
+Look, we've **spent a great deal of time** on this tender. **We cannot afford to lose it now**.
+
+9. Allocate time
+
+分配时间
+
+We need to **allocate sufficient time** on this task to ensure it gets done properly.
+
+10. Lose time
+
+耽误时间
+
+**There's no time to lose**. We need to head to the airport now.
+
+11. Invest time
+
+投入时间
+
+We've **invested a lot of time** on cultivating this connection. We cannot abandon it now.
+
+12. Give time
+
+宽限时日
+
+If you could just **give me more time**, I promise I'll get the figures to you by tomorrow.
+
+**topic**
+describ the city which your live in
+
