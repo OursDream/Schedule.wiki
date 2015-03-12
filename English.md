@@ -256,3 +256,22 @@ If you could just **give me more time**, I promise I'll get the figures to you b
 **topic**
 describ the city which your live in
 
+===
+**vocabulary**
+impluse 推动；刺激
+invention  n 发明，创造
+journey
+leather  皮革，皮革制品
+
+**sentence**
+supply me with **something more attractively**
+output comes after input
+
+**share**
+
+http://e.3edu.net/rc/E_29476.html
+
+
+
+
+
