@@ -256,16 +256,92 @@ If you could just **give me more time**, I promise I'll get the figures to you b
 **topic**
 describ the city which your live in
 
+***
+
 ===
 **vocabulary**
+
 impluse 推动；刺激
+
 invention  n 发明，创造
+
 journey
+
 leather  皮革，皮革制品
 
 **sentence**
+
 supply me with **something more attractively**
+
 output comes after input
+
+Time is up． 时间要到了
+
+Count me on 算上我
+
+Feel better? 好点了吗?
+
+That's neat． 这很好。
+
+Do l have to 非做不可吗?
+
+ He is my age． 他和我同岁。
+
+Do me a favor? 帮个忙，好吗
+
+Help yourself． 别客气。
+
+ I'm on a diet． 我在节食。
+
+Keep in Touch． 保持联络。
+
+Who's calling? 是哪一位?
+
+You did right． 你做得对。
+
+You set me up! 你出卖我!
+
+Enjoy yourself! 祝你玩得开心!
+
+How's it going? 怎么样?
+
+I have no idea． 我没有头绪。
+
+ I just made it! 我做到了!
+
+ I'll see to it 我会留意的。
+
+I'm in a hurry! 我在赶时间!
+
+It's up to you． 由你决定。
+
+It's her field． 这是她的本行。
+
+Give me a hand! 帮帮我!
+
+ You owe me one．你欠我一个人情。
+
+Any day will do． 哪一天都行
+
+T can't help it. 我情不自禁。
+
+I don't mean it. 我不是故意的。
+
+ I'll fix you Up． 我会帮你打点的。
+
+It sounds great!． 听起来很不错。
+
+So far，So good． 目前还不错。
+
+You can make it! 你能做到!
+
+Control yourself! 克制一下!
+
+He is ill in bed． 他卧病在床。
+
+How's everything? 一切还好吧?
+
+I'm On your side． 我全力支持你。
 
 **share**
 
