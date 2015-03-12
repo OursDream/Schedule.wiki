@@ -343,6 +343,20 @@ How's everything? 一切还好吧?
 
 I'm On your side． 我全力支持你。
 
+熬夜/通宵 stay up
+
+worn out 疲乏，磨穿
+
+忙得连轴转 work round the clock
+
+我忙得要命! I'm so busy that I think I'm going to die.=I'm so busy that I could die.
+
+我快累死了! I'm exhausted.=I'm too tired to stand up.
+
+**加班的对话**
+
+http://www.oralpractice.com/topic/shangwuduihua/11639.html
+
 **share**
 
 http://e.3edu.net/rc/E_29476.html
