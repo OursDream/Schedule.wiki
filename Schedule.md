@@ -836,3 +836,5 @@ candy也会有的，house也会有的。
 [工作]录制演示系统视频，打包各个组块可执行程序。编写简单的爬虫程序给师弟做例子。 修改程序不合理的地方。
 
 [英语]背单词并记录； 阅读并记录好的句子句型。 听老托，  准备topic
+
+keep in mind that do not bully me anymore
