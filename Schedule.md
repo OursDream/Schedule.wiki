@@ -838,7 +838,7 @@ candy也会有的，house也会有的。
 [英语]背单词并记录； 阅读并记录好的句子句型。 听老托，  准备topic
 
 keep in mind that do not bully me anymore
-i won't 
+no,i'm not. i didn't and i won't 
 
 finish info
 视频录制完成，程序打包完成，爬虫例子完成。听英语。
