@@ -838,3 +838,10 @@ candy也会有的，house也会有的。
 [英语]背单词并记录； 阅读并记录好的句子句型。 听老托，  准备topic
 
 keep in mind that do not bully me anymore
+i won't 
+
+finish info
+视频录制完成，程序打包完成，爬虫例子完成。听英语。
+
+###16/3/2015
+装一下django，装一下rabbitMQ  ， 在自己机器上部一下项目
