@@ -357,6 +357,12 @@ worn out 疲乏，磨穿
 
 http://www.oralpractice.com/topic/shangwuduihua/11639.html
 
+**topic：work overtime**
+
+it's a common sense that work overtime in internet company in china, expecailly in baidu , ali, 360, huawei and so on. work overtime is neccessary,i think, if the project is urgent（emergency）. your should be paid for 1.5 times for workday overtime and 2 times for weekends. in addition, you can order a overtime meal or go out for a overtime meal and report  the expense.  last but not least , you can take some time off later if you work overtime.  
+but in company i list above ，it's not these case.  they encourage staff to work overtime regularly whatever whether it is emergency. such ali, they often work in '996' pattern,means that work from 9am to 9pm from monday to saturday. they advocate this as company cultrue. what's worse， you won't get overtime pay in some company.
+i don't like these pattern. i think,these company don't attech enough importance to people's efforts. i desire to work in google. it's 
+
 **share**
 
 http://e.3edu.net/rc/E_29476.html
