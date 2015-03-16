@@ -383,6 +383,8 @@ stitch v缝，缝合
 verse n诗，韵文
 vessel n 船，容器，器皿
 
+hollow adj 空的，虚伪的。
+military
 
 
 
