@@ -368,6 +368,23 @@ i don't like these pattern. i think,these company don't attech enough importance
 http://e.3edu.net/rc/E_29476.html
 
 
+***
+ornament 装饰物；装饰，修饰
+paint 油漆，颜料；v油漆
+poison n毒药 vt 毒害，败坏
+polish 磨光，光泽；vt 擦亮，发亮
+powder
+porter
+regret
+respect  尊重，尊敬
+smash 打碎，粉碎
+strech v伸展，伸长
+stitch v缝，缝合
+verse n诗，韵文
+vessel n 船，容器，器皿
+
+
+
 
 
 
