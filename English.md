@@ -359,9 +359,13 @@ http://www.oralpractice.com/topic/shangwuduihua/11639.html
 
 **topic：work overtime**
 
-it's a common sense that work overtime in internet company in china, expecailly in baidu , ali, 360, huawei and so on. work overtime is neccessary,i think, if the project is urgent（emergency）. your should be paid for 1.5 times for workday overtime and 2 times for weekends. in addition, you can order a overtime meal or go out for a overtime meal and report  the expense.  last but not least , you can take some time off later if you work overtime.  
-but in company i list above ，it's not these case.  they encourage staff to work overtime regularly whatever whether it is emergency. such ali, they often work in '996' pattern,means that work from 9am to 9pm from monday to saturday. they advocate this as company cultrue. what's worse， you won't get overtime pay in some company.
-i don't like these pattern. i think,these company don't attech enough importance to people's efforts. i desire to work in google. it's 
+working overtime is a common sence in internet company in china, expecailly in baidu , ali, 360, huawei and so on. it is neccessary,i think, if the project is urgent（emergency）. at the same time , some extra treatment should be given for staff who work overtime. for example, you should be paid for 1.5 times for workday overtime and 2 times for weekends. a overtime meal should be supplied free .  last but not least , you can take some time off later if you work overtime.  
+
+but in company i list above ，it's not these case.  they encourage staff to work overtime regularly whatever whether it is emergency. such ali, staff  often work in '996' pattern, means that work from 9am to 9pm from monday to saturday. they advocate this as company cultrue. what's worse， you even won't get overtime pay .
+
+in china, laborers may hold a low regard for their wages and working conditions, and believed making a living was the No. 1 reason to work.
+
+i don't like these pattern. i think,these company don't attech enough importance to people's efforts. i desire to work in google for it supplys extremly well work condition , rich income , and ,last but not least , chance work with brilliant colleague。 as hard as i work, i can realize my dream. 
 
 **share**
 
@@ -371,6 +375,7 @@ http://e.3edu.net/rc/E_29476.html
 ***
 ornament 装饰物；装饰，修饰
 paint 油漆，颜料；v油漆
+
 poison n毒药 vt 毒害，败坏
 polish 磨光，光泽；vt 擦亮，发亮
 powder
@@ -384,7 +389,7 @@ verse n诗，韵文
 vessel n 船，容器，器皿
 
 hollow adj 空的，虚伪的。
-military
+military 军事的
 
 
 
