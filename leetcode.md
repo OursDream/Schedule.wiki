@@ -30,6 +30,8 @@ python 中如果myset为空ans+=[[num[0]]+lis for lis in myset] 语句执行结�
 
 **result=[ts+ip for ip in temp]  如果temp为[]  则result也为[]**
 
+python 除法 3/-10 竟然得-1  天哪！！ 不是地板除啊。
+
 ##动态规划
 * 凡是可以用递归的都要考虑是否可以用动态规划
 
