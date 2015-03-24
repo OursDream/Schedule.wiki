@@ -392,6 +392,14 @@ hollow adj 空的，虚伪的。
 military 军事的
 
 
+***
+**why do you want to learn englist**
+
+important（three aspects）
+* in study  read original english technical artical and get first-hand information,enroll school（gre,tolfe）
+* in lift  make friends, taste culture, what's better travel all over the world without obstacle.
+* in work  international trade ,  expend forign market,  talk bussiness in english . bring more oppotunity  and benifit to promote.
+
 
 
 
