@@ -976,12 +976,12 @@ topic没准备，coursea没看。其他完成。
 有些内容写的不清，之后细化。
 
 ##本周任务(4.7-4.14)
-Codility lesson1-lesson3.
-《element of program interview》 item6-item13
-《effective C++》 item1-item14
-武器识别 本周完成数据标注  并且转化为cRF格式，准备进行训练。
-实习了解计算广告的相关基础。
-英语跟上
+1. Codility lesson1-lesson3.
+1. 《element of program interview》 item6-item13
+1. 《effective C++》 item1-item14
+1. 武器识别 本周完成数据标注  并且转化为cRF格式，准备进行训练。
+1. 实习了解计算广告的相关基础。
+1. 英语跟上
 
 ###7/4/2015
 1. 英语  老托， 读文章， 看coursea一段。 12：40-13：20
@@ -989,3 +989,6 @@ Codility lesson1-lesson3.
 1. <EPI> item6   19：40-20：40
 1. Codility lesson1  20：50-10：50
 1. 总结英文专业词汇 10：50-11：15
+1. 了解实体相关任务，考虑毕设内容
+
+**要严格执行计划！！  不能荒废，磋砣！ 加油！，  亲，你监督我哈**
