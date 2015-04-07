@@ -24,7 +24,7 @@
 
 * 3月  强化算法训练，再刷一遍leetcode，学习机器学习的各个模型，并实现模型。看《统计学习方法》《自然语言处理》《编程之美》
 
-* 4月  强化算法训练，再刷一遍leetcode;编程书籍，java（《JAVA编程思想》《深入理解JAVA虚拟机》） ，c++（《Effective C++》《STL源码剖析》《C缺陷与陷阱》）;
+* 4月  强化算法训练，完成Codility的lesson部分;编程书籍，java（《JAVA编程思想》《深入理解JAVA虚拟机》） ，c++（《Effective C++》《STL源码剖析》《C缺陷与陷阱》）;
 
 * 5月 强化算法训练，将《编程之美》上的一些题实现;编程书籍，设计模式（《Head First设计模式》），python（），linux(《鸟哥私房菜》《Unix高级编程》) ，shell脚本(《shell脚本学习指南》); 
 
