@@ -1003,3 +1003,13 @@ topic没准备，coursea没看。其他完成。
 1. leetcode 1题。  21：10-22：00
 1. 总结英文专业词汇 22：00-22：15
 1. 看计算广告的基础只是 slide 考虑主管的问题。
+
+计算广告的资源
+
+http://study.163.com/course/courseMain.htm?courseId=321007
+http://openresearch.baidu.com/courses/1301.jhtml
+http://www.techinads.com/archives/41
+http://blog.csdn.net/mytestmy/article/details/19088827
+http://sobuhu.com/ml/2013/01/25/r-ctr.html
+http://wbj0110.iteye.com/blog/2043065
+http://www.stanford.edu/class/msande239/
