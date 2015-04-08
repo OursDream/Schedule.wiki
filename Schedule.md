@@ -1016,3 +1016,4 @@ http://www.stanford.edu/class/msande239/
 http://www.techinads.com/archives/author/admin
 
 投递简历，小米，摩根
+填写linkedin简历(明后天)
