@@ -1014,3 +1014,5 @@ http://sobuhu.com/ml/2013/01/25/r-ctr.html
 http://wbj0110.iteye.com/blog/2043065
 http://www.stanford.edu/class/msande239/
 http://www.techinads.com/archives/author/admin
+
+投递简历，小米，摩根
