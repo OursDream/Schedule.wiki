@@ -1017,3 +1017,8 @@ http://www.techinads.com/archives/author/admin
 
 投递简历，小米，摩根
 填写linkedin简历(明后天)
+
+完成情况：除了leetcode1题 全部完成。
+
+###9/4/2015  
+今天的任务主要是熟悉工作内容，并看一些计算广告的知识。
