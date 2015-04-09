@@ -1022,3 +1022,4 @@ http://www.techinads.com/archives/author/admin
 
 ###9/4/2015  
 今天的任务主要是熟悉工作内容，并看一些计算广告的知识。
+老公，加油哦。。偷偷更新wiki了。都不管我了。
