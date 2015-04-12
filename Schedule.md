@@ -1042,3 +1042,6 @@ spark学习资料 http://blog.csdn.net/lizhe_dashuju/article/category/1781887
 http://www.infoobjects.com/spark-cookbook/
 http://databricks.com/blog/2015/01/07/ml-pipelines-a-new-high-level-api-for-mllib.html
 http://spark.apache.org/
+
+Cracking the coding interview--问题与解答
+http://www.hawstein.com/posts/ctci-solutions-contents.html
