@@ -1035,3 +1035,10 @@ http://www.techinads.com/archives/author/admin
 1. 制定一个长期的，详细的，合理的计划。
 
 老公，我今天也是这么想的。后面我需要兼顾自我提升，找工作，工作，和申请出国。至少我现在知道，出国了真的会挣很多钱，真的能够开阔视野，同样能力的人在国外能够生活的更好，而回国之后也绝对不会差，加油！吃过饭之后好好学习吧。
+
+学习spark，参加比赛。
+
+spark学习资料 http://blog.csdn.net/lizhe_dashuju/article/category/1781887
+http://www.infoobjects.com/spark-cookbook/
+http://databricks.com/blog/2015/01/07/ml-pipelines-a-new-high-level-api-for-mllib.html
+http://spark.apache.org/
