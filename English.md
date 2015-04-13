@@ -411,3 +411,15 @@ keep updating! dear
 **sentence**
 
 It is worth knowing that
+
+20150413
+you are supposed to do this project on your own time/ your own way
+
+the first thing i 'd like to point out is that ...
+
+i'd like to mention a little bit about ...
+
+part of my job is to help you make choices.
+
+
+
