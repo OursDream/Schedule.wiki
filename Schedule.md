@@ -1061,3 +1061,9 @@ new begin!
 今天的学习准备时长是4小时。
 * [中午和晚上] 9到CTCI题目。整理专业术语。
 * [下午]找师弟谈论实体识别项目，并布置接下来的任务。查看词表，并处理词表。了解并选定之后要看的开源项目。了解业界相关资讯。
+
+项目
+https://www.kaggle.com/c/word2vec-nlp-tutorial
+
+开源项目
+http://deeplearning4j.org/word2vec.html
