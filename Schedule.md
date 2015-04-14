@@ -1067,3 +1067,10 @@ https://www.kaggle.com/c/word2vec-nlp-tutorial
 
 开源项目
 http://deeplearning4j.org/word2vec.html
+
+完成情况：学习4小时完成，9道CTCI，整理专业术语。 实体识别项目词表处理没有处理完成。
+
+###14/4/2015
+[上午]继续处理词表。下载安装开源项目，并尝试应用。
+[中午下午]想去实习。
+[晚上]CTCI2小时，开源项目开始看。1h。
