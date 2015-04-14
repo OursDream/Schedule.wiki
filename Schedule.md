@@ -1064,7 +1064,7 @@ new begin!
 
 项目
 https://www.kaggle.com/c/word2vec-nlp-tutorial
-
+https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews
 开源项目
 http://deeplearning4j.org/word2vec.html
 
