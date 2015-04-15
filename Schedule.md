@@ -1083,3 +1083,4 @@ http://deeplearning4j.org/word2vec.html
 [下午]go to intern
 [晚上]2小时CTCI，1小时开源代码。
 
+加油，贵在坚持。
