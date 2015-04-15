@@ -1078,3 +1078,8 @@ http://deeplearning4j.org/word2vec.html
 全部完成
 
 ### 15/4/2015
+上午装内网机，出了问题，那个工程师装了半天没弄好。。。
+今天上午的representation由于会议室问题，转到明天上午了。
+[下午]go to intern
+[晚上]2小时CTCI，1小时开源代码。
+
