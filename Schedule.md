@@ -1092,3 +1092,5 @@ http://deeplearning4j.org/word2vec.html
 1. [下午]go to intern
 1. [晚上] 回来听经验交流 到9：30 余下1个半小时 完成CTCI2小时的工作量
 1. 将工作进度写入到excel中。
+
+老公，加油！为了陪我，你都没有完成计划。
