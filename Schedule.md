@@ -1100,3 +1100,5 @@ http://deeplearning4j.org/word2vec.html
 * [上午]准备实体识别的rest服务。
 * [下午] go to intern
 * [晚上] 陪老婆逛超市，整理资料 包括excel进度 师兄师姐信息  和摩根士丹利的在线笔试。
+
+晚上还有在线的笔试啊。亲爱的，加油！
