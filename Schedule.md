@@ -1109,3 +1109,5 @@ http://deeplearning4j.org/word2vec.html
 * [晚上]CTCI 2小时， c++ 到p90
 
 ##加油，任务必须完成。我会监督你的，之前说要参加比赛，让我们激情多一些吧。
+
+嗯嗯，我要专注一些！  之后更新wiki
