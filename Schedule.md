@@ -1136,3 +1136,10 @@ http://deeplearning4j.org/word2vec.html
 * 晚上写代码2提，然后看一会word2vec
 
 完成情况：word2vec没看，其他全部完成。
+
+### 29/4/2015
+要加油！！
+* 上午看看word2vec
+* 开组会
+* 去面试
+* 刷3题，看剑指offer6题。看effective C++ 2个item
