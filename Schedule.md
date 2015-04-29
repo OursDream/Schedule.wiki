@@ -1134,3 +1134,5 @@ http://deeplearning4j.org/word2vec.html
 * 去wx面试
 * 下午去sx
 * 晚上写代码2提，然后看一会word2vec
+
+完成情况：word2vec没看，其他全部完成。
