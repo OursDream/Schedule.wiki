@@ -1149,3 +1149,5 @@ http://deeplearning4j.org/word2vec.html
 * 下午写明明实体识别的评估程序
 * 晚上去理发
 * 刷3题，看剑指offer6题。看effective C++ 2个item
+
+亲爱的，加油，别哭，我会一直好好的陪着你的。
