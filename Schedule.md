@@ -1143,3 +1143,9 @@ http://deeplearning4j.org/word2vec.html
 * 开组会
 * 去面试
 * 刷3题，看剑指offer6题。看effective C++ 2个item
+
+### 4/5/2015
+青年节了！要加油！！
+* 下午写明明实体识别的评估程序
+* 晚上去理发
+* 刷3题，看剑指offer6题。看effective C++ 2个item
