@@ -1156,3 +1156,4 @@ http://deeplearning4j.org/word2vec.html
 
 ### 5/5/2015
 完成昨天的任务。
+嗯嗯，加油哦，不过写的好简单哦。
