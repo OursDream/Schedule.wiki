@@ -1151,3 +1151,8 @@ http://deeplearning4j.org/word2vec.html
 * 刷3题，看剑指offer6题。看effective C++ 2个item
 
 亲爱的，加油，别哭，我会一直好好的陪着你的。
+
+嗯嗯 你会陪着我吧？
+
+### 5/5/2015
+完成昨天的任务。
