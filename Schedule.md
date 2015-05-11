@@ -1173,3 +1173,5 @@ http://deeplearning4j.org/word2vec.html
 * [上午]将实体识别的预处理模块写出来并调试通过
 * [下午]了解实体识别模块的api并开始写模块外围
 * [晚上]写算法题 5题
+
+学习python 画图
