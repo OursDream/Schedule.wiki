@@ -1183,3 +1183,5 @@ http://deeplearning4j.org/word2vec.html
 * [上午] 整理实体识别封装模块
 * [下午] 去ali
 * [晚上] 算法3题
+
+亲爱的，加油哦，一定要加油！
