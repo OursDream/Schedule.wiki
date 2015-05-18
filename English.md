@@ -438,3 +438,9 @@ i am sure you will enjoy this community service and you'll gain valuable experie
 it looks good on your resume ,too. **showing that** you have experience with childern and that you care about community.
 if you'd like to sign up , or if you have any question , stop by professor's office this week.
 
+algorithm is an important component in computer science major.
+it might be successful because he sing a song when came back ,showing that he was happy.
+
+she is so farsighted that she often act as a mentor in my life no more than girl friend.
+
+
