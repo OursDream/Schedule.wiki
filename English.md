@@ -422,4 +422,19 @@ i'd like to mention a little bit about ...
 part of my job is to help you make choices.
 
 
+## one on one tutor
+community service is an **important component** here in our university.
+we encourage all student to volunteer for at least one community activity before they graduate.
+a new community program called "one on one" helps elementary students who've fallen behind.
+your Education major **might be** interested in it **because** its offer opportunity to do some teaching , **that is** tutoring in math ,english and both.
+you'd have to volunteer two hours a week for one semester.
+you can choose to help child with math,english or both.
+half-hour lessons are fine, so you can do the half hour of each subject two days a week.
+professor dodge will **act as** the mentor to the tutors
+he will be available to help you with lesson plans and suggestions of activities.
+he has office hour every Tuesday and Thursday afternoon.
+you can sign up for the program with him and  begin the tutoring next week.
+i am sure you will enjoy this community service and you'll gain valuable experience at the same time .
+it looks good on your resume ,too. **showing that** you have experience with childern and that you care about community.
+if you'd like to sign up , or if you have any question , stop by professor's office this week.
 
