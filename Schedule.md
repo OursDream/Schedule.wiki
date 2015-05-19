@@ -1242,6 +1242,7 @@ ______________________华丽的分割线______________________
 * 完成专业词汇整理 数学词汇 https://github.com/talentlei/Professional-Knowlegde/wiki/Professional-Knowlegde
 * 实体识别模块昨天由于分词lisence过期，要用新的分词，所以影响到了进度。还需要把分词整理一下。
 * 买手机，买自行车完成。
+
 ### 19/5/2015
 * 固定模式 不变
 * 一个topic 龙泉寺之行活动
