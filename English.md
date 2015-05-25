@@ -443,4 +443,6 @@ it might be successful because he sing a song when came back ,showing that he wa
 
 she is so farsighted that she often act as a mentor in my life no more than girl friend.
 
+加油！
+
 
