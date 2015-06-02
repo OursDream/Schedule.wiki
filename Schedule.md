@@ -1,4 +1,4 @@
-Welcome to the Schedule wiki!
+> Welcome to the Schedule wiki!
 
 #week task (26/11/2014-30/11/2014)
 * 每天刷4道题  共20道
