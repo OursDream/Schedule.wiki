@@ -41,3 +41,75 @@ python 除法 3/-10 竟然得-1  天哪！！ 不是地板除啊。
 **在求路径相关的题目时，注意当左子树或右子树为none时，只有一条路径可选**
 
 ##回溯
+
+
+class Solution {
+public:
+    /**
+     * @param s: A string 
+     * @param p: A string includes "." and "*"
+     * @return: A boolean
+     */
+    bool isMatch(const char *s, const char *p) {
+        // write your code here
+        if(*p=='\0') return *s=='\0';
+        if(*(p+1)!='*'){
+            if(*s!='\0'&&(*p==*s||*p=='.'))
+                return isMatch(++s,++p);
+            else return false;
+        }
+        else{
+            do{
+                if(isMatch(s,p+2))
+                    return true;
+            }while(*s!='\0'&&(*p==*s||*p=='.')&&s++);
+        }
+        return false;
+    }
+};
+
+
+class Solution {
+public:
+    /**
+     * @param matrix: a matrix of 0 and 1
+     * @return: an integer
+     */
+    int maxBaseSquare(vector<int>& matrix){
+        int mx = 0;
+        stack<int> stk;
+        for(int i=0; i<matrix.size(); i++){
+            while(!stk.empty()&&matrix[i]<matrix[stk.top()]){
+                int h = matrix[stk.top()];
+                stk.pop();
+                int wide = i-1-(stk.empty()?-1:stk.top());
+                int mn = min(h,wide);
+                if(mn*mn>mx)
+                    mx = mn*mn;
+            }
+            stk.push(i);
+        }
+        return mx;
+    }
+    int maxSquare(vector<vector<int> > &matrix) {
+        // write your code here
+        if(matrix.size()==0||matrix[0].size()==0)
+            return 0;
+        int mx = 0;
+        int row = matrix.size();
+        int col = matrix[0].size();
+        vector<int> base(col+1,0);
+        for(int i = 0; i<row; i++){
+            for(int j=0; j<col; j++){
+                if(matrix[i][j]==0)
+                    base[j] = 0;
+                else
+                    base[j] += 1;
+            }
+            int temp = maxBaseSquare(base);
+            if(temp>mx)
+                mx = temp;
+        }
+        return mx;
+    }
+};
